@@ -63,9 +63,10 @@ planning screens are tables and menus.
 
 ## Imported
 
-- `asciiverse/quickjs/`: QuickJS-ng 0.17.0 as in our Candy Box 2 (one
-  change in `quickjs-libc.c`: a signal interrupting `poll()` no longer ends
-  the event loop), MIT.
+- `asciiverse/quickjs/`: QuickJS-ng 0.17.0 as in our Candy Box 2 (two
+  changes in `quickjs-libc.c`: a signal interrupting `poll()` no longer ends
+  the event loop, and on Windows a console event that holds no character (a
+  resize, a focus change) no longer leaves the loop waiting for a key), MIT.
 
 ## Packaging
 
